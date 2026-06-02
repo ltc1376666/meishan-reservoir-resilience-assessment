@@ -1,0 +1,67 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(clip.exe)",
+      "Bash(ssh-keygen *)",
+      "Bash(jq --version)",
+      "WebSearch",
+      "Bash(npx skills *)",
+      "Bash(npm --version)",
+      "Bash(npx --version)",
+      "Bash(npm install *)",
+      "Bash(opencli --version)",
+      "Bash(opencli --help)",
+      "Bash(opencli)",
+      "Bash(opencli list *)",
+      "Bash(opencli xiaohongshu *)",
+      "Skill(update-config)",
+      "Bash(powershell *)",
+      "Bash(python3 *)",
+      "Bash(python *)",
+      "Bash(pacman --version)",
+      "Bash(winget search *)",
+      "Bash(cmd //c \"winget search miktex\")",
+      "Bash(winget install *)",
+      "Bash(\"/c/Users/ymxgs/AppData/Local/Programs/MiKTeX/miktex/bin/x64/pdflatex\" --version)",
+      "Bash(reg query *)",
+      "Bash(cmd.exe *)",
+      "mcp__ide__executeCode",
+      "Bash(pip list *)",
+      "Bash(pip install *)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -c \"(New-Object Media.SoundPlayer 'C:\\Windows\\Media\\Windows Notify.wav').PlaySync()\""
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -c \"(New-Object Media.SoundPlayer 'C:\\Windows\\Media\\Windows Notify.wav').PlaySync()\""
+          }
+        ]
+      }
+    ],
+    "Elicitation": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -c \"(New-Object Media.SoundPlayer 'C:\\Windows\\Media\\Windows Notify.wav').PlaySync()\""
+          }
+        ]
+      }
+    ]
+  }
+}
